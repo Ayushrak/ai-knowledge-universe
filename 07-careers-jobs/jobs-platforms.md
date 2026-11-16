@@ -41,4 +41,11 @@ https://www.linkedin.com/jobs — best for search, networking, referrals, and co
 14. **Dice (Tech-only)** https://www.dice.com — US tech contracts, H1B/remote-tech
 15. **Toptal** https://www.toptal.com — top 3% remote-tech, high pay
 
+## Daily routine (recommended)
+- **Naukri.com (regularly):** Update profile **daily** around **9:00 AM** and **2:00 PM** (fresh activity helps visibility). After update, **apply more** but note it’s crowded—prioritize roles with recent postings and keywords match. Track in `companies.md`.
+- **Then (order):** **Cutshort** → **Indeed** → **Hirist** → **others** (Wellfound/RemoteOK/Instahyre/etc., based on target: remote/hybrid/on-site/FAANG-track).
+- **LinkedIn:** Run saved searches/alerts; do referrals/messages + company jobs pages in parallel (not only Easy Apply volume).
+
+**Your take:** (add notes here after your experience—what worked, timings, response rates, tweaks)
+
 Rule: LinkedIn (referral/message) + 1 remote board + 1 India-tech board (Cutshort/Hirist) weekly. Track in `companies.md`.
