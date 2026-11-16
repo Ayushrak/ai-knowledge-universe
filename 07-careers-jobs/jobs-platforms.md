@@ -48,4 +48,26 @@ https://www.linkedin.com/jobs — best for search, networking, referrals, and co
 
 **Your take:** (add notes here after your experience—what worked, timings, response rates, tweaks)
 
+## Startup job platforms (quick view)
+| Platform | What you can find | Cost |
+| --- | --- | --- |
+| [YC Jobs](https://www.ycombinator.com/jobs) | YC startup vacancies | Free browsing |
+| [Wellfound](https://wellfound.com) | Startup engineering jobs | Free job seeker access |
+| [LinkedIn Jobs](https://www.linkedin.com/jobs) | Startup and product jobs | Free basic access |
+| [Himalayas](https://himalayas.app) | Remote opportunities | Free browsing |
+| [Startup.jobs](https://startup.jobs) | Startup vacancies and trends | Free browsing |
+| [Indeed](https://www.indeed.com) | Company and developer jobs | Free job searching |
+
+## How to find companies that recently raised funding
+Use these six sources (helpful for new startups research, funding signals, and hiring timing).
+
+1. **Crunchbase** — Start here. Search companies by funding type (Pre-seed, Seed, Series A), check announced funding dates, and identify investors/funding history. [Open Crunchbase](https://www.crunchbase.com/)
+2. **Tracxn** — Strong for Indian startup discovery: funding rounds, investors, industry/company info; useful to build a prospect list. [Open Tracxn](https://tracxn.com/)
+3. **Inc42** — Indian startup funding announcements, Seed and Series A news, founder and investor information. [Read Inc42](https://inc42.com/)
+4. **Entrackr** — Indian startup funding news, early-stage funding and business updates, ecosystem coverage. [Read Entrackr](https://entrackr.com/)
+5. **TechCrunch** — International startup funding news (Seed, Series A/B+), new AI and SaaS companies. [Read Venture coverage](https://techcrunch.com/category/venture/)
+6. **Y Combinator** — Discover recent startup batches, identify founders/company websites, and check who is hiring. [YC directory](https://www.ycombinator.com/companies)
+
+**Distinction:** YC shows companies in its portfolio but not a complete funding-round database. Use **Crunchbase** and **Tracxn** to fill that gap.
+
 Rule: LinkedIn (referral/message) + 1 remote board + 1 India-tech board (Cutshort/Hirist) weekly. Track in `companies.md`.
