@@ -8,6 +8,16 @@ on:
         description: 'Domain to scan'
         default: 'all'
 
+# The scheduled job commits the daily digest back to the repo, so the token
+# needs write access. Without this block the default token is read-only and
+# `git push` fails with 403, which broke every scheduled run.
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
 jobs:
   scan:
     runs-on: ubuntu-latest
